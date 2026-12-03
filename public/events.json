@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T21:02:28.202Z",
+  "generated": "2026-12-03T02:14:31.966Z",
   "home": {
     "name": "Weert",
     "lat": 51.2517,
@@ -8,7 +8,7 @@
   "report": {
     "curated": {
       "found": 8,
-      "kept": 4
+      "kept": 3
     },
     "wvdw": {
       "found": 1035
@@ -33,24 +33,6 @@
       "lng": 5.70203,
       "province": "Limburg",
       "km": 45
-    },
-    {
-      "source": "curated",
-      "id": "arcen-herfstig-2026",
-      "title": "Herfstig! in de Kasteeltuinen",
-      "cat": "kunst",
-      "start": "2026-10-01",
-      "end": "2026-11-01",
-      "place": "Kasteeltuinen Arcen",
-      "city": "Arcen",
-      "age": "Gezin",
-      "price": "Entree",
-      "why": "De tuinen in herfstkleuren, met een herfstexpositie.",
-      "url": "https://go-kids.nl/limburg/agenda",
-      "lat": 51.48689,
-      "lng": 6.19277,
-      "province": "Limburg",
-      "km": 43
     },
     {
       "source": "curated",
