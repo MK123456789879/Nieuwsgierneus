@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T19:12:42.297Z",
+  "generated": "2026-12-15T23:04:13.899Z",
   "home": {
     "name": "Weert",
     "lat": 51.2517,
@@ -8,7 +8,7 @@
   "report": {
     "curated": {
       "found": 8,
-      "kept": 3
+      "kept": 2
     },
     "wvdw": {
       "found": 1035
@@ -33,25 +33,6 @@
       "lng": 5.70203,
       "province": "Limburg",
       "km": 45
-    },
-    {
-      "source": "curated",
-      "id": "glow-2026",
-      "title": "GLOW lichtfestival: Connect",
-      "cat": "licht",
-      "start": "2026-11-07",
-      "end": "2026-11-14",
-      "time": "vanaf 18:30",
-      "place": "Eindhoven, Helmond, Best e.a.",
-      "city": "Eindhoven",
-      "age": "Gezin",
-      "price": "Gratis",
-      "why": "Lichtkunst op straat, met dit jaar een droneshow bij het Philips Stadion.",
-      "url": "https://gloweindhoven.nl/en/",
-      "lat": 51.45016,
-      "lng": 5.45854,
-      "province": "Noord-Brabant",
-      "km": 28
     },
     {
       "source": "curated",
