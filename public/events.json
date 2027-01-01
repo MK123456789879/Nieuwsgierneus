@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T10:53:23.811Z",
+  "generated": "2027-01-01T11:04:05.383Z",
   "home": {
     "name": "Weert",
     "lat": 51.2517,
@@ -11,7 +11,7 @@
       "kept": 2
     },
     "wvdw": {
-      "found": 1035
+      "found": 0
     }
   },
   "events": [
